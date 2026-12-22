@@ -1,8 +1,8 @@
-AIM:
+# AIM:
 
 To create the 3D model of Component 1 using Part Design in 3DEXPERIENCE.
 
-PROCEDURE:
+# PROCEDURE:
 
 Log in to the 3DEXPERIENCE platform and open the 3D Parts Creator app.
 
@@ -28,14 +28,13 @@ Update the part and check the specification tree for errors.
 
 Save the part and export it as a STEP (.stp) file.
 
-RESULT:
+# RESULT:
 
   The given component was completed.
 
 IMAGE:
- <img width="1600" height="843" alt="WhatsApp Image 2026-12-19 at 5 50 18 PM" src="https://github.com/user-attachments/assets/fff3dd9a-e917-4f45-ba59-fea849c6139e" />
+<img width="1600" height="843" alt="WhatsApp Image 2026-12-22 at 3 41 14 PM" src="https://github.com/user-attachments/assets/9567e5c3-6953-43df-ba20-fd7bbc2e37f9" />
 
 
 FILE:
-   https://drive.google.com/file/d/1IrfUr1jTK1jRZNWeKs-WgrdODedZJvzc/view?usp=drive_link
-
+   https://drive.google.com/file/d/1It6jqUGvC3a3U8vL0fzBrDZs9r6rqtsR/view?usp=drivesdk
